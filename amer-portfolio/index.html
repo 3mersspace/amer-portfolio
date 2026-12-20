@@ -1,0 +1,207 @@
+<!doctype html>
+<html lang="en" dir="ltr">
+  <head>
+    <meta charset="utf-8" />
+    <title>Amer Alshloul</title>
+    <meta
+      name="claude:search"
+      content="Personal portfolio site for Amer Alshloul with a deep indigo and orange look. A hero with portrait and two buttons, a chat assistant that answers questions and starts consultation booking, an About section and a footer. Works in English and Arabic. Background is faint code that lights up around the mouse pointer, similar to a hacker terminal."
+    />
+    <meta
+      name="viewport"
+      content="width=device-width, initial-scale=1, viewport-fit=cover"
+    />
+    <meta
+      name="description"
+      content="Amer Alshloul: Software Engineering student, IEEE Computer Society Vice Chair. Web, interfaces and tech events."
+    />
+    <meta name="theme-color" content="#16115e" />
+    <meta property="og:title" content="Amer Alshloul" />
+    <meta
+      property="og:description"
+      content="Software Engineering student and IEEE Computer Society Vice Chair. Book a consultation or ask my assistant."
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Sans+Arabic:wght@400;500;600&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href=""amer-portfolio\CSS\style.css"" />
+  </head>
+  <body>
+    <canvas id="bg"></canvas>
+    <header>
+      <svg
+        class="logo"
+        viewBox="0 0 32 32"
+        fill="none"
+        stroke="currentColor"
+        stroke-width="3"
+        role="img"
+        aria-label="logo"
+      >
+        <path d="M6 4h16v8H10v6h12v10H6z" />
+        <path d="M22 18l6 10" />
+      </svg>
+      <nav id="nav">
+        <a href="#home" data-i="nHome">Home</a
+        ><a href="#assistant" data-i="nAsst">Assistant</a>
+        <a href="#about" data-i="nAbout">About</a
+        ><a href="#contact" data-i="nContact">Contact</a>
+      </nav>
+      <button type="button" class="lang" id="lang" aria-label="Switch language">
+        العربية
+      </button>
+      <button
+        type="button"
+        class="menu"
+        id="menu"
+        aria-label="Menu"
+        aria-expanded="false"
+        aria-controls="nav"
+      >
+        <span></span><span></span>
+      </button>
+    </header>
+    <main>
+      <section id="home">
+        <div>
+          <h1>
+            <span data-i="hello">Hello I’m</span><br /><span data-i="name"
+              >Amer Alshloul</span
+            >
+          </h1>
+          <p class="role" data-i="role"></p>
+          <p class="tag">
+            <span data-i="iBuild">I build</span> <span id="rot"></span>
+          </p>
+          <div class="btns">
+            <button type="button" class="btn" id="bBook" data-i="book">
+              Book a consultation
+            </button>
+            <button type="button" class="btn" id="bExplore" data-i="explore">
+              Explore what you really want
+            </button>
+            <div class="soc">
+              <a
+                href="https://github.com/3mersspace"
+                target="_blank"
+                rel="noopener noreferrer"
+                aria-label="GitHub"
+                title="GitHub"
+                ><svg viewBox="0 0 24 24" fill="currentColor">
+                  <path
+                    d="M12 .5a11.5 11.5 0 0 0-3.64 22.41c.58.1.79-.25.79-.56v-2c-3.2.7-3.88-1.37-3.88-1.37-.52-1.33-1.28-1.68-1.28-1.68-1.05-.72.08-.7.08-.7 1.16.08 1.77 1.19 1.77 1.19 1.03 1.77 2.7 1.26 3.36.96.1-.75.4-1.26.73-1.55-2.55-.29-5.24-1.28-5.24-5.7 0-1.26.45-2.29 1.19-3.1-.12-.29-.52-1.46.11-3.05 0 0 .97-.31 3.18 1.18a11 11 0 0 1 5.78 0c2.2-1.49 3.17-1.18 3.17-1.18.63 1.59.23 2.76.11 3.05.74.81 1.18 1.84 1.18 3.1 0 4.43-2.7 5.4-5.27 5.69.41.36.78 1.06.78 2.14v3.17c0 .31.21.67.8.56A11.5 11.5 0 0 0 12 .5z"
+                  /></svg
+              ></a>
+              <a
+                href="https://www.linkedin.com/in/amerbshloul"
+                target="_blank"
+                rel="noopener noreferrer"
+                aria-label="LinkedIn"
+                title="LinkedIn"
+                ><svg viewBox="0 0 24 24" fill="currentColor">
+                  <path
+                    d="M4.98 3.5a2.5 2.5 0 1 1 0 5 2.5 2.5 0 0 1 0-5zM3 9.5h4V21H3zM9.5 9.5h3.8v1.6h.06c.53-1 1.83-2 3.77-2 4.03 0 4.77 2.65 4.77 6.1V21h-4v-5.1c0-1.22-.02-2.78-1.7-2.78-1.7 0-1.96 1.33-1.96 2.7V21h-4z"
+                  /></svg
+              ></a>
+              <a
+                href="mailto:amerbshloul@gmail.com"
+                aria-label="Email"
+                title="Email"
+                ><svg
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="1.8"
+                  stroke-linejoin="round"
+                >
+                  <path d="M3 6h18v12H3z" />
+                  <path d="M3 7l9 7 9-7" /></svg
+              ></a>
+            </div>
+          </div>
+        </div>
+        <div class="photo">
+          <img
+            alt="Amer Alshloul"
+            src=""amer-portfolio\assets\photo_2026-04-21_12-48-28-removebg-preview.png""
+            />
+        </div>
+      </section>
+
+      <section id="assistant">
+        <h2 data-i="tell">Tell me what you want!</h2>
+        <div class="chat">
+          <div id="log" aria-live="polite"></div>
+          <div class="row">
+            <input
+              type="text"
+              id="msg"
+              data-ip="ph"
+              placeholder="Ask me anything…"
+              autocomplete="off"
+            />
+            <button type="button" class="btn" id="send" data-i="send">
+              Send
+            </button>
+          </div>
+        </div>
+      </section>
+
+      <section id="about">
+        <h2 data-i="aboutT">About</h2>
+        <p class="lead" data-i="aboutP"></p>
+        <div class="grid">
+          <div>
+            <h3 data-i="skT">Skills</h3>
+            <div class="chips">
+              <span>JavaScript</span><span>C#</span><span>Python</span
+              ><span>C++</span><span>HTML</span><span>CSS</span><span>Git</span
+              ><span>SQL</span><span>NumPy</span><span>Pandas</span>
+            </div>
+          </div>
+          <div>
+            <h3 data-i="edT">Education</h3>
+            <p data-i="edP"></p>
+          </div>
+          <div>
+            <h3 data-i="exT">Experience</h3>
+            <p data-i="exP"></p>
+          </div>
+          <div>
+            <h3 data-i="prT">Projects</h3>
+            <p data-i="prP"></p>
+          </div>
+          <div>
+            <h3 data-i="ceT">Certifications</h3>
+            <ul>
+              <li>PCEP, Python Institute (2026)</li>
+              <li>Intro to HTML, CSS &amp; JavaScript, IBM</li>
+              <li>Machine Learning and AI Fundamentals, AWS</li>
+              <li>IEEE Volunteering (2026)</li>
+            </ul>
+          </div>
+        </div>
+      </section>
+    </main>
+    <footer id="contact">
+      <span data-i="rights">© 2026 Amer Alshloul</span>
+      <a href="mailto:amerbshloul@gmail.com">amerbshloul@gmail.com</a
+      ><a href="tel:+962795071698" dir="ltr">+962&nbsp;79&nbsp;507&nbsp;1698</a>
+      <a
+        href="https://www.linkedin.com/in/amerbshloul"
+        target="_blank"
+        rel="noopener noreferrer"
+        >LinkedIn</a
+      ><a
+        href="https://github.com/3mersspace"
+        target="_blank"
+        rel="noopener noreferrer"
+        >GitHub</a
+      >
+    </footer>
+
+    <script src=""amer-portfolio\JS\script.js""></script>
+  </body>
+</html>
